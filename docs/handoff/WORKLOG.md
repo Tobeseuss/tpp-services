@@ -741,4 +741,6 @@ Stage Summary:
 
 Stage Summary:
 - بستهٔ انتقال کامل شد و روی main گیت‌هاب است؛ مدل بعدی با NEXT_MODEL_PROMPT.md شروع می‌کند
-- (SHA و لینک merge در انتهای همین Task پس از انتشار تکمیل شد — الگوی Taskهای قبل)
+- شاخه chore/ai-handoff (کامیت 804aeae) → merge بدون fast-forward به main (merge commit e363114) → هر دو شاخه روی origin
+- تأیید API: main=e363114، هر ۵ فایل docs/handoff/ + AGENTS.md روی main قابل مشاهده‌اند، latest Release همچنان v2.3.1 (بدون تغییر نسخه — کامیت صرفاً مستنداتی طبق قاعده ۳)
+- فایل‌های مستنداتی تغییریافته در این Task: AGENTS.md (جدید)، docs/handoff/STATE.md (جدید)، docs/handoff/DECISIONS.md (جدید)، docs/handoff/CHAT_DIGEST.md (جدید)، docs/handoff/WORKLOG.md (جدید — همین فایل)، docs/handoff/NEXT_MODEL_PROMPT.md (جدید)، .github/scripts/* + README ایندکس (جدید)، README.md (نسخه 2.3.1 + حذف خط دایری + جدول مستندات)، DEVELOPERS.md (نکته ۴۱)
